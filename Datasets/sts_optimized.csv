@@ -1,0 +1,6 @@
+Type,EngulfCategory,EntryTime,Session,Outcome
+L,HPC,16,N,1
+S,LPC,16,N,1
+S,LCC,17,T,1
+S,LCC,15,L,1
+L,HPC,17,N,2
